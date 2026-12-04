@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador</title>
+  <style>
+    body { background: #121212; color: #f2f2f2; font-family: sans-serif; text-align: center; padding-top: 4rem; }
+    button { background: #2a2a2a; color: #f2f2f2; border: 1px solid #555; font-size: 1.5rem; padding: .3rem 1rem; cursor: pointer; }
+    button:hover { background: #3a3a3a; }
+  </style>
+</head>
+<body>
+  <h1 id="count">0</h1>
+  <button onclick="update(-1)">-</button>
+  <button onclick="update(1)">+</button>
+  <script>
+    let n = 0;
+    function update(d) {
+      n += d;
+      document.getElementById('count').textContent = n;
+    }
+  </script>
+</body>
+</html>

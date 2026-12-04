@@ -32,3 +32,5 @@ Notas y código del curso de Claude Code.
 | 06 | [Memoria rápida con `#` y dónde se guarda](03-primeros-pasos-con-claude-code/06-memoria-con-almohadilla.md) |
 | 07 | [Dar contexto con imágenes, texto y archivos](03-primeros-pasos-con-claude-code/07-contexto-con-imagenes-y-archivos.md) |
 | 08 | [Depurar errores con Claude](03-primeros-pasos-con-claude-code/08-depurar-errores.md) |
+| 09 | [Depurar con el historial de Git y mencionar archivos con `@`](03-primeros-pasos-con-claude-code/09-historial-git-y-menciones.md) |
+| 10 | [Power-up de disparo triple: rama + plan mode](03-primeros-pasos-con-claude-code/10-power-up-con-ramas-y-plan-mode.md) |

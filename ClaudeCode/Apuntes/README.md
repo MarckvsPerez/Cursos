@@ -2,6 +2,12 @@
 
 Notas y código del curso de Claude Code.
 
+## Referencia
+
+| Documento | Contenido |
+|-----------|-----------|
+| [Cheatsheet de Claude Code](cheatsheet-claude-code.md) | Prefijos del *prompt* y *slash commands* por categoría (versión Markdown del PDF del curso). |
+
 ## 01 · Instalación y consumo
 
 | # | Tema |
@@ -34,3 +40,14 @@ Notas y código del curso de Claude Code.
 | 08 | [Depurar errores con Claude](03-primeros-pasos-con-claude-code/08-depurar-errores.md) |
 | 09 | [Depurar con el historial de Git y mencionar archivos con `@`](03-primeros-pasos-con-claude-code/09-historial-git-y-menciones.md) |
 | 10 | [Power-up de disparo triple: rama + plan mode](03-primeros-pasos-con-claude-code/10-power-up-con-ramas-y-plan-mode.md) |
+
+## 04 · Fundamentos - Flujo de trabajo
+
+| # | Tema |
+|---|------|
+| 01 | [*Fork*, clonar el proyecto Tetris y `/init`](04-fundamentos-flujo-de-trabajo/01-fork-clonar-e-init-tetris.md) |
+| 02 | [Atajos del *prompt* y comandos iniciales](04-fundamentos-flujo-de-trabajo/02-atajos-de-prompt-y-comandos-iniciales.md) |
+| 03 | [Flujo de trabajo diario: `/clear`, `/compact`, `/memory`, `/resume`, `/copy`, `/effort`](04-fundamentos-flujo-de-trabajo/03-flujo-de-trabajo-diario.md) |
+| 04 | [`/loop`, `/schedule` y el primer *skill* (`/clima`)](04-fundamentos-flujo-de-trabajo/04-loop-schedule-y-skill-clima.md) |
+| 05 | [Integración de Claude con GitHub](04-fundamentos-flujo-de-trabajo/05-integracion-github.md) |
+| 06 | [Revisar la rama de Claude y cerrar el *issue* con un *pull request*](04-fundamentos-flujo-de-trabajo/06-revisar-rama-y-pull-request.md) |
